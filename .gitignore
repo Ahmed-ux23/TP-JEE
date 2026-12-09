@@ -1,0 +1,5 @@
+target/
+*.zip
+src/main/resources/db.properties
+
+target/
